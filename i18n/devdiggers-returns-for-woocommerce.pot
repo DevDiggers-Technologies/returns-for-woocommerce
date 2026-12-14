@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: DevDiggers Returns for WooCommerce 1.1.0\n"
 "Report-Msgid-Bugs-To: "
 "https://wordpress.org/support/plugin/devdiggers-returns-for-woocommerce\n"
-"POT-Creation-Date: 2026-11-24 18:08:52+00:00\n"
+"POT-Creation-Date: 2026-12-14 12:47:43+00:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -38,11 +38,11 @@ msgstr ""
 msgid "DevDiggers Returns"
 msgstr ""
 
-#: functions.php:150 includes/admin-dashboard.php:142
+#: functions.php:150 includes/admin-dashboard.php:148
 msgid "Dashboard"
 msgstr ""
 
-#: functions.php:151 includes/admin-dashboard.php:167
+#: functions.php:151 includes/admin-dashboard.php:173
 msgid "Configuration"
 msgstr ""
 
@@ -749,7 +749,11 @@ msgstr ""
 msgid "DevDiggers Returns – Returns & EU Withdrawal"
 msgstr ""
 
-#: includes/admin-dashboard.php:147 includes/admin-dashboard.php:266
+#: includes/admin-dashboard.php:141
+msgid "Search return requests, orders, customers and settings"
+msgstr ""
+
+#: includes/admin-dashboard.php:153 includes/admin-dashboard.php:335
 #: templates/admin/dashboard/dashboard-template.php:71
 #: templates/admin/dashboard/dashboard-template.php:126
 #: templates/admin/request/request-create-template.php:43
@@ -757,238 +761,262 @@ msgstr ""
 msgid "Requests"
 msgstr ""
 
-#: includes/admin-dashboard.php:152
+#: includes/admin-dashboard.php:158
 #: templates/admin/request/request-view-template.php:283
 msgid "Withdrawals"
 msgstr ""
 
-#: includes/admin-dashboard.php:157
+#: includes/admin-dashboard.php:163
 msgid "Rules"
 msgstr ""
 
-#: includes/admin-dashboard.php:162
+#: includes/admin-dashboard.php:168
 msgid "Customers"
 msgstr ""
 
-#: includes/admin-dashboard.php:170
+#: includes/admin-dashboard.php:176
 #: templates/admin/configuration/configuration-template.php:194
 msgid "General"
 msgstr ""
 
-#: includes/admin-dashboard.php:171
+#: includes/admin-dashboard.php:177
 msgid "Return Policy"
 msgstr ""
 
-#: includes/admin-dashboard.php:172
+#: includes/admin-dashboard.php:178
 msgid "Reasons"
 msgstr ""
 
-#: includes/admin-dashboard.php:173
+#: includes/admin-dashboard.php:179
 #: templates/admin/configuration/configuration-template.php:361
 msgid "Statuses"
 msgstr ""
 
-#: includes/admin-dashboard.php:174
+#: includes/admin-dashboard.php:180
 msgid "Resolutions"
 msgstr ""
 
-#: includes/admin-dashboard.php:175
+#: includes/admin-dashboard.php:181
 msgid "EU Withdrawal"
 msgstr ""
 
-#: includes/admin-dashboard.php:176
+#: includes/admin-dashboard.php:182
 #: templates/admin/configuration/configuration-template.php:514
 msgid "Warranty"
 msgstr ""
 
-#: includes/admin-dashboard.php:177
+#: includes/admin-dashboard.php:183
 msgid "Shipping Labels"
 msgstr ""
 
-#: includes/admin-dashboard.php:178
+#: includes/admin-dashboard.php:184
 msgid "Fraud Protection"
 msgstr ""
 
-#: includes/admin-dashboard.php:179
+#: includes/admin-dashboard.php:185
 #: templates/admin/configuration/configuration-template.php:572
 msgid "Automation"
 msgstr ""
 
-#: includes/admin-dashboard.php:180
+#: includes/admin-dashboard.php:186
 #: templates/admin/configuration/configuration-template.php:592
 msgid "Emails"
 msgstr ""
 
-#: includes/admin-dashboard.php:181
+#: includes/admin-dashboard.php:187
 msgid "Appearance"
 msgstr ""
 
-#: includes/admin-dashboard.php:182
+#: includes/admin-dashboard.php:188
 #: templates/admin/configuration/configuration-template.php:621
 msgid "Advanced"
 msgstr ""
 
-#: includes/admin-dashboard.php:183
+#: includes/admin-dashboard.php:189
 msgid "Import"
 msgstr ""
 
-#: includes/admin-dashboard.php:200
+#: includes/admin-dashboard.php:204
+#: templates/admin/configuration/configuration-template.php:651
+#: templates/admin/configuration/configuration-template.php:693
+#: templates/admin/configuration/configuration-template.php:739
+msgid "Actions"
+msgstr ""
+
+#: includes/admin-dashboard.php:209
+msgid "New return request"
+msgstr ""
+
+#: includes/admin-dashboard.php:212
+msgid "add create rma return exchange on behalf of customer"
+msgstr ""
+
+#: includes/admin-dashboard.php:247
+#. translators: 1: request number, 2: order number
+msgid "%1$s, order #%2$s"
+msgstr ""
+
+#: includes/admin-dashboard.php:254
+msgid "Return requests"
+msgstr ""
+
+#: includes/admin-dashboard.php:269
 msgid "Results per page"
 msgstr ""
 
-#: includes/admin-dashboard.php:266
+#: includes/admin-dashboard.php:335
 msgid "EU Withdrawals"
 msgstr ""
 
-#: includes/admin-dashboard.php:268 includes/admin-dashboard.php:277
+#: includes/admin-dashboard.php:337 includes/admin-dashboard.php:346
 msgid "Export CSV"
 msgstr ""
 
-#: includes/admin-dashboard.php:273
+#: includes/admin-dashboard.php:342
 msgid "Add New"
 msgstr ""
 
-#: includes/admin-dashboard.php:283
+#: includes/admin-dashboard.php:352
 msgid ""
 "Every withdrawal statement submitted through the \"Withdraw from contract "
 "here\" function, with the date and time it was received. Keep these as your "
 "record."
 msgstr ""
 
-#: includes/admin-dashboard.php:301
+#: includes/admin-dashboard.php:370
 msgid "Search"
 msgstr ""
 
-#: includes/admin-dashboard.php:328
+#: includes/admin-dashboard.php:397
 msgid "Set different return rules for different products"
 msgstr ""
 
-#: includes/admin-dashboard.php:329
+#: includes/admin-dashboard.php:398
 msgid ""
 "One return window fits most stores to start with. Rules let you treat sale "
 "items, big-ticket products and loyal customers differently, and decide "
 "simple requests for you."
 msgstr ""
 
-#: includes/admin-dashboard.php:331
+#: includes/admin-dashboard.php:400
 msgid "Return windows per product, category, customer role or country"
 msgstr ""
 
-#: includes/admin-dashboard.php:332
+#: includes/admin-dashboard.php:401
 msgid ""
 "Final-sale rules by item price, order total or customer, with your own "
 "message"
 msgstr ""
 
-#: includes/admin-dashboard.php:333
+#: includes/admin-dashboard.php:402
 msgid "Auto-approve or auto-reject requests by reason, value or customer"
 msgstr ""
 
-#: includes/admin-dashboard.php:334
+#: includes/admin-dashboard.php:403
 msgid "Restocking fees, fixed or a percentage, never on store-fault reasons"
 msgstr ""
 
-#: includes/admin-dashboard.php:335
+#: includes/admin-dashboard.php:404
 msgid "Free return shipping above an order value, and photo rules per item value"
 msgstr ""
 
-#: includes/admin-dashboard.php:336
+#: includes/admin-dashboard.php:405
 msgid "Keep-it refunds: refund cheap items without asking for them back"
 msgstr ""
 
-#: includes/admin-dashboard.php:354
+#: includes/admin-dashboard.php:423
 msgid "Spot serial returners before you refund them"
 msgstr ""
 
-#: includes/admin-dashboard.php:355
+#: includes/admin-dashboard.php:424
 msgid ""
 "See every customer who has asked for a return, with their return rate by "
 "number of orders and by spend, and stop abuse without blocking honest "
 "customers."
 msgstr ""
 
-#: includes/admin-dashboard.php:357
+#: includes/admin-dashboard.php:426
 msgid "Return rate by orders and by value for every customer"
 msgstr ""
 
-#: includes/admin-dashboard.php:358
+#: includes/admin-dashboard.php:427
 #: templates/admin/configuration/configuration-template.php:560
 msgid "Serial returner, very quick return, late-in-window and high-value flags"
 msgstr ""
 
-#: includes/admin-dashboard.php:359
+#: includes/admin-dashboard.php:428
 msgid "Risk score on every request and in the list"
 msgstr ""
 
-#: includes/admin-dashboard.php:360
+#: includes/admin-dashboard.php:429
 msgid ""
 "Flag a customer to hold their requests for review, or block by email and "
 "domain"
 msgstr ""
 
-#: includes/admin-dashboard.php:361
+#: includes/admin-dashboard.php:430
 msgid "EU withdrawals are never refused, only flagged"
 msgstr ""
 
-#: includes/admin-dashboard.php:425
+#: includes/admin-dashboard.php:494
 msgid "Delete this permanently? This cannot be undone."
 msgstr ""
 
-#: includes/admin-dashboard.php:426
+#: includes/admin-dashboard.php:495
 msgid "Refund this request now? Refunds cannot be undone from here."
 msgstr ""
 
-#: includes/admin-dashboard.php:427
+#: includes/admin-dashboard.php:496
 msgid "Choose a label file"
 msgstr ""
 
-#: includes/admin-dashboard.php:428
+#: includes/admin-dashboard.php:497
 msgid "Use this file"
 msgstr ""
 
-#: includes/admin-dashboard.php:429
+#: includes/admin-dashboard.php:498
 #: templates/admin/configuration/configuration-template.php:730
 msgid "Remove"
 msgstr ""
 
-#: includes/admin-dashboard.php:431
+#: includes/admin-dashboard.php:500
 #. translators: 1: requests done, 2: requests found
 msgid "Importing… %1$d of %2$d"
 msgstr ""
 
-#: includes/admin-dashboard.php:433
+#: includes/admin-dashboard.php:502
 #. translators: 1: requests checked, 2: requests found
 msgid "Checking… %1$d of %2$d"
 msgstr ""
 
-#: includes/admin-dashboard.php:435
+#: includes/admin-dashboard.php:504
 #. translators: 1: requests to import, 2: requests skipped
 msgid "%1$d ready to import, %2$d already imported or without an order."
 msgstr ""
 
-#: includes/admin-dashboard.php:437
+#: includes/admin-dashboard.php:506
 #. translators: 1: requests imported, 2: requests skipped
 msgid "%1$d imported, %2$d skipped."
 msgstr ""
 
-#: includes/admin-dashboard.php:438
+#: includes/admin-dashboard.php:507
 msgid "Nothing new to import. You are up to date."
 msgstr ""
 
-#: includes/admin-dashboard.php:439
+#: includes/admin-dashboard.php:508
 msgid "Imported just now"
 msgstr ""
 
-#: includes/admin-dashboard.php:440
+#: includes/admin-dashboard.php:509
 #: templates/admin/configuration/import-template.php:157
 msgid "Import new requests"
 msgstr ""
 
-#: includes/admin-dashboard.php:441
+#: includes/admin-dashboard.php:510
 msgid "The import stopped. Run it again: requests already imported are skipped."
 msgstr ""
 
-#: includes/admin-dashboard.php:459
+#: includes/admin-dashboard.php:528
 #. translators: %s: five-star link
 msgid ""
 "If you really like our plugin, please leave us a %s rating, we'll really "
@@ -2906,12 +2934,6 @@ msgstr ""
 #: templates/admin/configuration/configuration-template.php:651
 #: templates/admin/configuration/import-template.php:191
 msgid "Active"
-msgstr ""
-
-#: templates/admin/configuration/configuration-template.php:651
-#: templates/admin/configuration/configuration-template.php:693
-#: templates/admin/configuration/configuration-template.php:739
-msgid "Actions"
 msgstr ""
 
 #: templates/admin/configuration/configuration-template.php:667

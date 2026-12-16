@@ -295,7 +295,8 @@ Free version questions go to the support forum here on WordPress.org. The develo
 * New: Optional AI tools to approve, reject or change the status of a request with a note to the customer, add a note or message the customer, and mark returned items received. They stay off until you allow them, every change is logged under WooCommerce > Status > Logs, and refunds stay with you.
 * New: DevDiggers Plugins > AI & MCP page. Connect Claude, ChatGPT, Claude Code, Codex, Cursor, VS Code or any MCP client by signing in and clicking Allow, with an on and off switch per plugin and per write tool, a Try panel and an activity log.
 * Improved: The admin menu, the admin header and the AI & MCP entry now say "Returns" instead of "DevDiggers Returns".
-* Improved: Updated the DevDiggers framework to 1.3.0. The title bar with Save stays visible on edit screens while you scroll on desktop, and admin charts and pickers keep working when a theme or plugin replaces the shared Select2 script.
+* New: A Search button in the plugin header (or press Ctrl/Cmd + K) that finds return requests, orders, customers and settings from any plugin screen.
+* Improved: Updated the DevDiggers framework to 1.3.1. The title bar with Save stays visible on edit screens while you scroll on desktop, and admin charts and pickers keep working when a theme or plugin replaces the shared Select2 script.
 
 = 1.0.0 - 2026-10-31 =
 * Initial free release.

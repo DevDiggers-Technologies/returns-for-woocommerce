@@ -10,7 +10,7 @@ Free WooCommerce returns plugin by [DevDiggers](https://devdiggers.com/): a retu
 | Prefix / namespace | `ddwcwr` / `DDWCWPReturns` |
 | Requires | WordPress 6.5, PHP 7.4, WooCommerce 9.0 |
 | Tested up to | WordPress 7.1, WooCommerce 11.2 |
-| Stable tag | 1.1.0 |
+| Stable tag | 1.1.1 |
 | License | GPL-3.0-or-later |
 
 ## What it does

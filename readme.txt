@@ -172,7 +172,7 @@ The services above are provided by DevDiggers: Terms and Conditions https://devd
 **3. Gravatar (avatar images)**
 
 * What it is: Gravatar, the avatar service operated by Automattic, used through WordPress core's `get_avatar()`.
-* What it is used for: Showing the customer's avatar on the request screen and the administrator's avatar in the plugin dashboard header. This is standard WordPress behaviour.
+* What it is used for: Showing the customer's avatar on the return request screen. This is standard WordPress behaviour.
 * When data is sent: When those admin screens are viewed and avatars are enabled under Settings > Discussion. Turning avatars off there stops the requests.
 * What data is sent: A hash of the email address inside the image URL, plus the usual request data such as IP address and user agent.
 * Endpoint: https://secure.gravatar.com/avatar/

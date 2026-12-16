@@ -5,7 +5,7 @@ Author: DevDiggers
 Author URI: https://devdiggers.com/
 Tags: rma, woocommerce returns, withdrawal button, refund request, cancel order
 Requires at least: 6.9
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 WC requires at least: 9.0
 WC tested up to: 11.2

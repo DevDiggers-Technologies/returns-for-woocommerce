@@ -137,6 +137,12 @@ if ( ! class_exists( 'DDWCWR_Admin_Dashboard' ) ) {
 				'capability'              => 'manage_woocommerce',
 				'upgrade_url'             => 'https://wpreturns.com/',
 				'screen_options_callback' => [ $this, 'ddwcwr_add_screen_options' ],
+				'search'                  => [
+					'placeholder' => esc_html__( 'Search return requests, orders, customers and settings', 'devdiggers-returns-for-woocommerce' ),
+					'index'       => [ $this, 'ddwcwr_search_index' ],
+					'callback'    => [ $this, 'ddwcwr_search_find' ],
+					'sources'     => [ 'orders' ],
+				],
 				'menus'                   => [
 					'dashboard'     => [
 						'label'    => esc_html__( 'Dashboard', 'devdiggers-returns-for-woocommerce' ),
@@ -187,6 +193,69 @@ if ( ! class_exists( 'DDWCWR_Admin_Dashboard' ) ) {
 			];
 
 			$this->dashboard = new DDFW_Plugin_Dashboard( $args );
+		}
+
+		/**
+		 * What the header search matches in the browser: the actions that start something.
+		 *
+		 * @return array Items for the framework search.
+		 */
+		public function ddwcwr_search_index() {
+			$group = __( 'Actions', 'devdiggers-returns-for-woocommerce' );
+			$items = [];
+
+			if ( ddwcwr_current_user_can() ) {
+				$items[] = [
+					'title'    => __( 'New return request', 'devdiggers-returns-for-woocommerce' ),
+					'url'      => admin_url( 'admin.php?page=ddwcwr-dashboard&menu=requests&action=add' ),
+					'group'    => $group,
+					'keywords' => __( 'add create rma return exchange on behalf of customer', 'devdiggers-returns-for-woocommerce' ),
+				];
+			}
+
+			return $items;
+		}
+
+		/**
+		 * Live records for the header search: return requests and withdrawals by request number, order number,
+		 * customer name or email, or tracking number.
+		 *
+		 * @param string $term What was typed.
+		 * @return array Groups.
+		 */
+		public function ddwcwr_search_find( $term ) {
+			if ( ! ddwcwr_current_user_can() ) {
+				return [];
+			}
+
+			$limit  = \DevDiggers\Framework\Includes\DDFW_Search::LIMIT;
+			$types  = ddwcwr_get_request_types();
+			$format = get_option( 'date_format' );
+			$groups = [];
+			$items  = [];
+
+			$requests = ( new \DDWCWPReturns\Helper\Request\DDWCWR_Request_Helper() )->get_requests(
+				[
+					'search' => $term,
+					'limit'  => $limit,
+				]
+			);
+
+			foreach ( $requests as $request ) {
+				$items[] = [
+					/* translators: 1: request number, 2: order number */
+					'title' => sprintf( __( '%1$s, order #%2$s', 'devdiggers-returns-for-woocommerce' ), ddwcwr_get_request_number( $request['id'] ), $request['order_id'] ),
+					'url'   => admin_url( 'admin.php?page=ddwcwr-dashboard&menu=' . ( 'withdrawal' === $request['type'] ? 'withdrawals' : 'requests' ) . '&request-id=' . absint( $request['id'] ) ),
+					'meta'  => implode( ' · ', array_filter( [ $types[ $request['type'] ] ?? $request['type'], ddwcwr_get_status_label( $request['status'] ), $request['customer_name'] ? $request['customer_name'] : $request['customer_email'], mysql2date( $format, $request['created'] ) ] ) ),
+				];
+			}
+
+			$groups[] = [
+				'label' => __( 'Return requests', 'devdiggers-returns-for-woocommerce' ),
+				'items' => $items,
+			];
+
+			return $groups;
 		}
 
 		/**
